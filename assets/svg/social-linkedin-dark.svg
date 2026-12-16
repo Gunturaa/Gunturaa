@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="48" viewBox="0 0 202 48" role="img" aria-label="LinkedIn (guntur-tri-atmaja)">
+  <title>LinkedIn (guntur-tri-atmaja)</title>
+  <defs>
+    
+  </defs>
+  <style>
+    * { box-sizing: border-box; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      .anim-cell, .anim-row, .anim-tile, .anim-bar { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="201" height="47" rx="10" fill="#111520" stroke="#252b3d"/>
+  <rect x="16" y="16" width="16" height="16" rx="3" fill="none" stroke="#c4b5fd" stroke-width="1.5"/><text class="sans" x="24" y="28" text-anchor="middle" font-size="10.5" font-weight="700" fill="#c4b5fd">in</text>
+  <text class="sans" x="44" y="21" font-size="12.5" font-weight="600" fill="#f0f4fc">LinkedIn</text>
+  <text class="mono" x="44" y="36" font-size="10.5" fill="#8892a8">guntur-tri-atmaja</text>
+    
+</svg>

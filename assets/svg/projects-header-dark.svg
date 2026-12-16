@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="38" viewBox="0 0 840 38" role="img" aria-label="Featured Projects Header">
+  <title>Featured Projects Header</title>
+  <defs>
+    
+  </defs>
+  <style>
+    * { box-sizing: border-box; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      .anim-cell, .anim-row, .anim-tile, .anim-bar { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="839" height="37" rx="10" fill="#111520" stroke="#252b3d"/>
+  <rect x="20" y="14.5" width="9" height="9" rx="2" fill="#8b5cf6"/>
+  <text class="mono" x="36" y="23.5" font-size="13.5" font-weight="700" fill="#f0f4fc">projects</text>
+  <text class="mono" x="820" y="23.5" text-anchor="end" font-size="11.5" fill="#8892a8">gh repo list --featured</text>
+    
+</svg>

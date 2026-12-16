@@ -1,91 +1,117 @@
-<h2 align="left">Hi 👋! My name is Gunturaa</h2>
-
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500" alt="developer banner animation" />
-</div>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/svg/hero-light.svg">
+  <img alt="Gunturaa pixel avatar and animated block-square name banner" src="./assets/svg/hero-dark.svg" width="840" height="304" fetchpriority="high">
+</picture>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Gunturaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
+<br/>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/svg/about-light.svg">
+  <img alt="About Gunturaa presented as a git commit graph" src="./assets/svg/about-dark.svg" width="840" height="306">
+</picture>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gunturaa&bg_color=00000000&color=8b949e&line=58a6ff&point=58a6ff&area=false&hide_border=true&hide_title=true&height=240" alt="Gunturaa GitHub contribution graph" />
-</div>
+<br/>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/svg/stack-light.svg">
+  <img alt="Gunturaa tech stack grid with 16 technologies" src="./assets/svg/stack-dark.svg" width="840" height="232">
+</picture>
 
-<img align="right" height="150" src="https://user-images.githubusercontent.com/74038190/218265814-3084a4ba-809c-4135-afc0-8685d0f634b3.gif" alt="coding animation" />
+<br/>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/stats-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/svg/stats-langs-light.svg">
+  <img alt="Gunturaa GitHub statistics and language distribution" src="./assets/svg/stats-langs-dark.svg" width="840" height="256">
+</picture>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo" />
-  <img width="12" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo" />
-</div>
+<br/>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/svg/streak-light.svg">
+  <img alt="Gunturaa 52-week contribution activity heatmap and streak" src="./assets/svg/streak-dark.svg" width="840" height="212">
+</picture>
 
-<div align="left">
-  <a href="https://www.instagram.com/_atmaaja" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo" />
-  </a>
-  <a href="https://www.linkedin.com/in/guntur-tri-atmaja-47a714351/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-  <a href="https://www.facebook.com/mas.chill.12/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="facebook logo" />
-  </a>
-  <a href="mailto:gunturhanabi222@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-</div>
+<br/>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/projects-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/svg/projects-header-light.svg">
+  <img alt="Featured projects section header" src="./assets/svg/projects-header-dark.svg" width="840" height="38">
+</picture>
 
 <p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=g3ulfb72onbnovpyju47y0lut&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=g3ulfb72onbnovpyju47y0lut&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=false" alt="Spotify Now Playing" />
+  <a href="https://github.com/Gunturaa/VoltDeck">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/project-1-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/project-1-light.svg">
+      <img alt="VoltDeck repository card" src="./assets/svg/project-1-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/Gunturaa/RelayPost-Extension-Chrome">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/project-2-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/project-2-light.svg">
+      <img alt="RelayPost-Extension-Chrome repository card" src="./assets/svg/project-2-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/Gunturaa/KineticMotion">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/project-3-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/project-3-light.svg">
+      <img alt="KineticMotion repository card" src="./assets/svg/project-3-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/Gunturaa/navigasiesp32">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/project-4-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/project-4-light.svg">
+      <img alt="navigasiesp32 repository card" src="./assets/svg/project-4-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://portofolio-guntur.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/social-portfolio-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/social-portfolio-light.svg">
+      <img alt="Open Gunturaa Portfolio website" src="./assets/svg/social-portfolio-dark.svg" width="24%">
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/guntur-tri-atmaja-47a714351/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/social-linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/social-linkedin-light.svg">
+      <img alt="Open Gunturaa LinkedIn profile" src="./assets/svg/social-linkedin-dark.svg" width="24%">
+    </picture>
+  </a>
+  <a href="https://www.instagram.com/_atmaaja/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/social-instagram-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/social-instagram-light.svg">
+      <img alt="Open Gunturaa Instagram profile" src="./assets/svg/social-instagram-dark.svg" width="24%">
+    </picture>
+  </a>
+  <a href="mailto:gunturhanabi222@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/social-email-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/svg/social-email-light.svg">
+      <img alt="Email Gunturaa" src="./assets/svg/social-email-dark.svg" width="24%">
+    </picture>
   </a>
 </p>
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/svg/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/svg/footer-light.svg">
+  <img alt="Git push main progress footer" src="./assets/svg/footer-dark.svg" width="840" height="74">
 </picture>
 
-<div align="center">
-  <img height="200" src="https://i.imgur.com/tzYKRfd.gif" alt="footer animation" />
 </div>

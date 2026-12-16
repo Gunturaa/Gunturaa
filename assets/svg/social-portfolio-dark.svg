@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="48" viewBox="0 0 202 48" role="img" aria-label="Portfolio (vercel.app)">
+  <title>Portfolio (vercel.app)</title>
+  <defs>
+    
+  </defs>
+  <style>
+    * { box-sizing: border-box; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      .anim-cell, .anim-row, .anim-tile, .anim-bar { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="201" height="47" rx="10" fill="#111520" stroke="#252b3d"/>
+  <circle cx="24" cy="24" r="8" fill="none" stroke="#c4b5fd" stroke-width="1.5"/><ellipse cx="24" cy="24" rx="3.8" ry="8" fill="none" stroke="#c4b5fd" stroke-width="1.3"/><line x1="16" y1="24" x2="32" y2="24" stroke="#c4b5fd" stroke-width="1.3"/>
+  <text class="sans" x="44" y="21" font-size="12.5" font-weight="600" fill="#f0f4fc">Portfolio</text>
+  <text class="mono" x="44" y="36" font-size="10.5" fill="#8892a8">vercel.app</text>
+    
+</svg>

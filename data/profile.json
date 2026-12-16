@@ -1,0 +1,171 @@
+{
+  "username": "Gunturaa",
+  "display_name": "GUNTURAA",
+  "full_name": "Guntur Tri Atmaja",
+  "tagline": "Informatics Graduate · Full-Stack Web, Linux & Embedded IoT",
+  "location": "Yogyakarta, Indonesia",
+  "website_label": "portofolio-guntur.vercel.app",
+  "website_url": "https://portofolio-guntur.vercel.app/",
+  "avatar_url": "https://avatars.githubusercontent.com/u/127828195?v=4",
+  "avatar_local": "assets/avatar.png",
+  "about_commits": [
+    {
+      "hash": "bd5ef32",
+      "ref": "HEAD -> main",
+      "message": "building KineticMotion, a TypeScript + FFmpeg lyric video studio"
+    },
+    {
+      "hash": "9c4e12a",
+      "ref": "",
+      "message": "shipped RelayPost Chrome MV3 extension for multi-group scheduling"
+    },
+    {
+      "hash": "4d8b30e",
+      "ref": "",
+      "message": "released VoltDeck v1.0, browser remote & file transfer for Linux"
+    },
+    {
+      "hash": "7a2f619",
+      "ref": "",
+      "message": "built MintSpot, a GTK4 5GHz Wi-Fi Direct hotspot for Linux Mint"
+    },
+    {
+      "hash": "e31c8b4",
+      "ref": "",
+      "message": "built ESP32 smartwatch & Dasai Mochi firmware in C/C++ (10 stars)"
+    },
+    {
+      "hash": "10a4d92",
+      "ref": "",
+      "message": "init: Informatics graduate from Yogyakarta, started with C# & web"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "code": "TS" },
+    { "name": "JavaScript", "code": "JS" },
+    { "name": "React", "code": "Re" },
+    { "name": "Next.js", "code": "Nx" },
+    { "name": "Python", "code": "Py" },
+    { "name": "C++", "code": "C+" },
+    { "name": "C#", "code": "C#" },
+    { "name": "PHP", "code": "PH" },
+    { "name": "Vite", "code": "Vt" },
+    { "name": "Tailwind", "code": "Tw" },
+    { "name": "Node.js", "code": "Nd" },
+    { "name": "HTML/CSS", "code": "</>" },
+    { "name": "Flask", "code": "Fl" },
+    { "name": "MySQL", "code": "DB" },
+    { "name": "Linux", "code": "Lx" },
+    { "name": "ESP32", "code": "IoT" }
+  ],
+  "stats": {
+    "contributions_year": 93,
+    "public_repos": 59,
+    "total_stars": 11,
+    "followers": 10,
+    "total_forks": 2,
+    "longest_streak": 3,
+    "active_days": 18,
+    "prs": null,
+    "issues": null,
+    "synced_from_graphql": false
+  },
+  "languages_source_note": "53 repos",
+  "languages": [
+    { "name": "C#", "pct": 30 },
+    { "name": "HTML", "pct": 25 },
+    { "name": "TypeScript", "pct": 11 },
+    { "name": "Python", "pct": 9 },
+    { "name": "JavaScript", "pct": 9 },
+    { "name": "C / C++ & other", "pct": 16 }
+  ],
+  "featured_projects": [
+    {
+      "name": "VoltDeck",
+      "url": "https://github.com/Gunturaa/VoltDeck",
+      "visibility": "Public",
+      "badge": "MIT",
+      "description": "Linux remote control & two-way file transfer from any phone browser, zero mobile app.",
+      "tags": ["Python", "JavaScript", "GTK3", "Linux"],
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "RelayPost-Extension-Chrome",
+      "url": "https://github.com/Gunturaa/RelayPost-Extension-Chrome",
+      "visibility": "Public",
+      "badge": "MIT",
+      "description": "Chrome MV3 extension for multi-group Facebook posting with CSV import and spintax.",
+      "tags": ["JavaScript", "Chrome MV3", "IndexedDB"],
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "KineticMotion",
+      "url": "https://github.com/Gunturaa/KineticMotion",
+      "visibility": "Public",
+      "badge": "v1.0",
+      "description": "Kinetic lyric motion video studio built in React and TypeScript with FFmpeg.",
+      "tags": ["TypeScript", "React", "Vite", "FFmpeg"],
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "navigasiesp32",
+      "url": "https://github.com/Gunturaa/navigasiesp32",
+      "visibility": "Public",
+      "badge": "★ 7",
+      "description": "ESP32 smartwatch UI on 240x240 ST7789 TFT with Android BLE sync and navigation.",
+      "tags": ["C++", "ESP32", "BLE", "ST7789"],
+      "stars": 7,
+      "forks": 2
+    }
+  ],
+  "socials": [
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "handle": "vercel.app",
+      "url": "https://portofolio-guntur.vercel.app/"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "guntur-tri-atmaja",
+      "url": "https://www.linkedin.com/in/guntur-tri-atmaja-47a714351/"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@_atmaaja",
+      "url": "https://www.instagram.com/_atmaaja/"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "gunturhanabi222",
+      "url": "mailto:gunturhanabi222@gmail.com"
+    }
+  ],
+  "calendar_end_date": "2026-12-16",
+  "calendar_active_days": {
+    "2026-07-12": 1,
+    "2026-07-13": 2,
+    "2026-07-14": 3,
+    "2026-07-16": 2,
+    "2026-07-29": 4,
+    "2026-07-30": 1,
+    "2026-08-01": 4,
+    "2026-08-11": 1,
+    "2026-08-12": 3,
+    "2026-08-24": 4,
+    "2026-08-25": 4,
+    "2026-11-03": 1,
+    "2026-11-04": 1,
+    "2026-11-05": 1,
+    "2026-11-23": 1,
+    "2026-11-24": 1,
+    "2026-11-26": 3,
+    "2026-11-27": 1
+  }
+}

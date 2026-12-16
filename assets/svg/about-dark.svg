@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" role="img" aria-label="About Gunturaa - git log">
+  <title>About Gunturaa - git log</title>
+  <defs>
+    
+  </defs>
+  <style>
+    * { box-sizing: border-box; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    
+    @keyframes rowCycle {
+      0%   { opacity: 0; transform: translateX(-8px); }
+      8%   { opacity: 1; transform: translateX(0); }
+      85%  { opacity: 1; transform: translateX(0); }
+      93%  { opacity: 0; transform: translateX(-4px); }
+      100% { opacity: 0; transform: translateX(-8px); }
+    }
+    @keyframes railDraw {
+      0%   { stroke-dashoffset: 260; opacity: 0.2; }
+      15%  { stroke-dashoffset: 0; opacity: 1; }
+      85%  { stroke-dashoffset: 0; opacity: 1; }
+      95%  { stroke-dashoffset: 260; opacity: 0.2; }
+      100% { stroke-dashoffset: 260; opacity: 0.2; }
+    }
+    .commit-row {
+      opacity: 0;
+      animation: rowCycle 14s ease-out infinite;
+    }
+    .git-rail {
+      stroke-dasharray: 260;
+      animation: railDraw 14s ease-out infinite;
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+      .anim-cell, .anim-row, .anim-tile, .anim-bar { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="839" height="305" rx="12" fill="#111520" stroke="#252b3d"/>
+
+  <!-- Section Header -->
+  <rect x="26" y="22" width="9" height="9" rx="2" fill="#8b5cf6"/>
+  <text class="mono" x="42" y="31" font-size="13.5" font-weight="700" fill="#f0f4fc">about</text>
+  <text class="mono" x="814" y="31" text-anchor="end" font-size="11.5" fill="#8892a8">git log --graph --oneline</text>
+  <line x1="26" y1="46" x2="814" y2="46" stroke="#252b3d" stroke-width="1"/>
+
+  <!-- Branch Rail -->
+  <line class="git-rail" x1="40" y1="76" x2="40" y2="261" stroke="#4c2f8a" stroke-width="2"/>
+
+  <!-- Commit Entries -->
+  <g class="anim-row commit-row" style="animation-delay:0.25s"><rect x="32" y="68" width="16" height="16" rx="4" fill="none" stroke="#8b5cf6" stroke-width="1.3" stroke-opacity="0.65"/><rect x="35" y="71" width="10" height="10" rx="2.2" fill="#c4b5fd"/><text class="mono" x="62" y="80" font-size="12" font-weight="600" fill="#c4b5fd">bd5ef32</text><rect x="122" y="65" width="114.8" height="20" rx="4" fill="#151a28" stroke="#4c2f8a"/><text class="mono" x="129" y="79" font-size="11" font-weight="600" fill="#c4b5fd">(HEAD -&gt; main)</text><text class="sans" x="246.8" y="80" font-size="13.5" fill="#f0f4fc">building KineticMotion, a TypeScript + FFmpeg lyric video studio</text></g><g class="anim-row commit-row" style="animation-delay:0.47s"><rect x="35" y="108" width="10" height="10" rx="2.2" fill="#8b5cf6"/><text class="mono" x="62" y="117" font-size="12" font-weight="600" fill="#c4b5fd">9c4e12a</text><text class="sans" x="128.0" y="117" font-size="13.5" fill="#f0f4fc">shipped RelayPost Chrome MV3 extension for multi-group scheduling</text></g><g class="anim-row commit-row" style="animation-delay:0.69s"><rect x="35" y="145" width="10" height="10" rx="2.2" fill="#8b5cf6"/><text class="mono" x="62" y="154" font-size="12" font-weight="600" fill="#c4b5fd">4d8b30e</text><text class="sans" x="128.0" y="154" font-size="13.5" fill="#f0f4fc">released VoltDeck v1.0, browser remote &amp; file transfer for Linux</text></g><g class="anim-row commit-row" style="animation-delay:0.91s"><rect x="35" y="182" width="10" height="10" rx="2.2" fill="#6d28d9"/><text class="mono" x="62" y="191" font-size="12" font-weight="600" fill="#c4b5fd">7a2f619</text><text class="sans" x="128.0" y="191" font-size="13.5" fill="#f0f4fc">built MintSpot, a GTK4 5GHz Wi-Fi Direct hotspot for Linux Mint</text></g><g class="anim-row commit-row" style="animation-delay:1.13s"><rect x="35" y="219" width="10" height="10" rx="2.2" fill="#6d28d9"/><text class="mono" x="62" y="228" font-size="12" font-weight="600" fill="#c4b5fd">e31c8b4</text><text class="sans" x="128.0" y="228" font-size="13.5" fill="#f0f4fc">built ESP32 smartwatch &amp; Dasai Mochi firmware in C/C++ (10 stars)</text></g><g class="anim-row commit-row" style="animation-delay:1.35s"><rect x="35" y="256" width="10" height="10" rx="2.2" fill="#6d28d9"/><text class="mono" x="62" y="265" font-size="12" font-weight="600" fill="#c4b5fd">10a4d92</text><text class="sans" x="128.0" y="265" font-size="13.5" fill="#f0f4fc">init: Informatics graduate from Yogyakarta, started with C# &amp; web</text></g>
+    
+</svg>
