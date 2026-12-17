@@ -2,7 +2,7 @@
   "username": "Gunturaa",
   "display_name": "GUNTURAA",
   "full_name": "Guntur Tri Atmaja",
-  "tagline": "Informatics Graduate · Full-Stack Web, Linux & Embedded IoT",
+  "tagline": "Informatics Graduate \u00b7 Full-Stack Web, Linux & Embedded IoT",
   "location": "Yogyakarta, Indonesia",
   "website_label": "portofolio-guntur.vercel.app",
   "website_url": "https://portofolio-guntur.vercel.app/",
@@ -41,43 +41,109 @@
     }
   ],
   "stack": [
-    { "name": "TypeScript", "code": "TS" },
-    { "name": "JavaScript", "code": "JS" },
-    { "name": "React", "code": "Re" },
-    { "name": "Next.js", "code": "Nx" },
-    { "name": "Python", "code": "Py" },
-    { "name": "C++", "code": "C+" },
-    { "name": "C#", "code": "C#" },
-    { "name": "PHP", "code": "PH" },
-    { "name": "Vite", "code": "Vt" },
-    { "name": "Tailwind", "code": "Tw" },
-    { "name": "Node.js", "code": "Nd" },
-    { "name": "HTML/CSS", "code": "</>" },
-    { "name": "Flask", "code": "Fl" },
-    { "name": "MySQL", "code": "DB" },
-    { "name": "Linux", "code": "Lx" },
-    { "name": "ESP32", "code": "IoT" }
+    {
+      "name": "TypeScript",
+      "code": "TS"
+    },
+    {
+      "name": "JavaScript",
+      "code": "JS"
+    },
+    {
+      "name": "React",
+      "code": "Re"
+    },
+    {
+      "name": "Next.js",
+      "code": "Nx"
+    },
+    {
+      "name": "Python",
+      "code": "Py"
+    },
+    {
+      "name": "C++",
+      "code": "C+"
+    },
+    {
+      "name": "C#",
+      "code": "C#"
+    },
+    {
+      "name": "PHP",
+      "code": "PH"
+    },
+    {
+      "name": "Vite",
+      "code": "Vt"
+    },
+    {
+      "name": "Tailwind",
+      "code": "Tw"
+    },
+    {
+      "name": "Node.js",
+      "code": "Nd"
+    },
+    {
+      "name": "HTML/CSS",
+      "code": "</>"
+    },
+    {
+      "name": "Flask",
+      "code": "Fl"
+    },
+    {
+      "name": "MySQL",
+      "code": "DB"
+    },
+    {
+      "name": "Linux",
+      "code": "Lx"
+    },
+    {
+      "name": "ESP32",
+      "code": "IoT"
+    }
   ],
   "stats": {
-    "contributions_year": 93,
+    "contributions_year": 94,
     "public_repos": 59,
     "total_stars": 11,
     "followers": 10,
     "total_forks": 2,
     "longest_streak": 3,
-    "active_days": 18,
-    "prs": null,
-    "issues": null,
-    "synced_from_graphql": false
+    "active_days": 19,
+    "prs": 1,
+    "issues": 1,
+    "synced_from_graphql": true
   },
-  "languages_source_note": "53 repos",
+  "languages_source_note": "by code size",
   "languages": [
-    { "name": "C#", "pct": 30 },
-    { "name": "HTML", "pct": 25 },
-    { "name": "TypeScript", "pct": 11 },
-    { "name": "Python", "pct": 9 },
-    { "name": "JavaScript", "pct": 9 },
-    { "name": "C / C++ & other", "pct": 16 }
+    {
+      "name": "JavaScript",
+      "pct": 63
+    },
+    {
+      "name": "CSS",
+      "pct": 8
+    },
+    {
+      "name": "HTML",
+      "pct": 7
+    },
+    {
+      "name": "PHP",
+      "pct": 7
+    },
+    {
+      "name": "TypeScript",
+      "pct": 6
+    },
+    {
+      "name": "Other",
+      "pct": 9
+    }
   ],
   "featured_projects": [
     {
@@ -86,7 +152,12 @@
       "visibility": "Public",
       "badge": "MIT",
       "description": "Linux remote control & two-way file transfer from any phone browser, zero mobile app.",
-      "tags": ["Python", "JavaScript", "GTK3", "Linux"],
+      "tags": [
+        "Python",
+        "JavaScript",
+        "GTK3",
+        "Linux"
+      ],
       "stars": 0,
       "forks": 0
     },
@@ -96,7 +167,11 @@
       "visibility": "Public",
       "badge": "MIT",
       "description": "Chrome MV3 extension for multi-group Facebook posting with CSV import and spintax.",
-      "tags": ["JavaScript", "Chrome MV3", "IndexedDB"],
+      "tags": [
+        "JavaScript",
+        "Chrome MV3",
+        "IndexedDB"
+      ],
       "stars": 0,
       "forks": 0
     },
@@ -106,7 +181,12 @@
       "visibility": "Public",
       "badge": "v1.0",
       "description": "Kinetic lyric motion video studio built in React and TypeScript with FFmpeg.",
-      "tags": ["TypeScript", "React", "Vite", "FFmpeg"],
+      "tags": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "FFmpeg"
+      ],
       "stars": 0,
       "forks": 0
     },
@@ -114,9 +194,14 @@
       "name": "navigasiesp32",
       "url": "https://github.com/Gunturaa/navigasiesp32",
       "visibility": "Public",
-      "badge": "★ 7",
+      "badge": "\u2605 7",
       "description": "ESP32 smartwatch UI on 240x240 ST7789 TFT with Android BLE sync and navigation.",
-      "tags": ["C++", "ESP32", "BLE", "ST7789"],
+      "tags": [
+        "C++",
+        "ESP32",
+        "BLE",
+        "ST7789"
+      ],
       "stars": 7,
       "forks": 2
     }
@@ -147,7 +232,7 @@
       "url": "mailto:gunturhanabi222@gmail.com"
     }
   ],
-  "calendar_end_date": "2026-12-16",
+  "calendar_end_date": "2026-12-17",
   "calendar_active_days": {
     "2026-07-12": 1,
     "2026-07-13": 2,
@@ -166,6 +251,7 @@
     "2026-11-23": 1,
     "2026-11-24": 1,
     "2026-11-26": 3,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-12-16": 1
   }
 }
