@@ -664,7 +664,7 @@
     <!-- Status terminal line -->
     <rect x="276.0" y="242" width="520" height="30" rx="6" fill="#0d1117" stroke="#252b3d"/>
     <text class="mono" x="288.0" y="261" font-size="11.5" fill="#c4b5fd">$</text>
-    <text class="mono" x="302.0" y="261" font-size="11.5" fill="#a4adc2">whoami  &gt;  Guntur Tri Atmaja · 59 public repos · 11 stars</text>
+    <text class="mono" x="302.0" y="261" font-size="11.5" fill="#a4adc2">whoami  &gt;  Guntur Tri Atmaja · 60 public repos · 11 stars</text>
     <rect class="cursor" x="774.0" y="251" width="7" height="12" rx="1.5" fill="#8b5cf6"/>
   </g>
     
