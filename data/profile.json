@@ -107,13 +107,13 @@
     }
   ],
   "stats": {
-    "contributions_year": 121,
-    "public_repos": 60,
+    "contributions_year": 132,
+    "public_repos": 62,
     "total_stars": 11,
     "followers": 10,
     "total_forks": 2,
     "longest_streak": 3,
-    "active_days": 21,
+    "active_days": 22,
     "prs": 1,
     "issues": 1,
     "synced_from_graphql": true
@@ -121,28 +121,28 @@
   "languages_source_note": "by code size",
   "languages": [
     {
-      "name": "JavaScript",
-      "pct": 61
-    },
-    {
-      "name": "CSS",
-      "pct": 7
-    },
-    {
       "name": "HTML",
-      "pct": 7
+      "pct": 40
     },
     {
-      "name": "PHP",
+      "name": "JavaScript",
+      "pct": 34
+    },
+    {
+      "name": "C",
       "pct": 7
     },
     {
       "name": "TypeScript",
-      "pct": 6
+      "pct": 4
+    },
+    {
+      "name": "CSS",
+      "pct": 4
     },
     {
       "name": "Other",
-      "pct": 12
+      "pct": 11
     }
   ],
   "featured_projects": [
@@ -232,7 +232,7 @@
       "url": "mailto:gunturhanabi222@gmail.com"
     }
   ],
-  "calendar_end_date": "2026-12-27",
+  "calendar_end_date": "2026-12-28",
   "calendar_active_days": {
     "2026-07-12": 1,
     "2026-07-13": 1,
@@ -254,6 +254,7 @@
     "2026-11-27": 1,
     "2026-12-16": 1,
     "2026-12-22": 4,
-    "2026-12-23": 2
+    "2026-12-23": 2,
+    "2026-12-27": 3
   }
 }
